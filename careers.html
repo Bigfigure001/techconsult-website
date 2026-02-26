@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Careers — TechConsult</title>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">TechConsult</a></h1>
+    </header>
+
+    <main>
+        <section id="why-work">
+            <h2>Why Work With Us</h2>
+            <p>We offer impactful projects, career growth, and a collaborative culture.</p>
+        </section>
+
+        <section id="open-positions">
+            <h2>Open Positions</h2>
+            <article>
+                <h3>Senior Software Engineer</h3>
+                <p>Location: Remote / Big City</p>
+                <p>Type: Full-time</p>
+                <h4>Description</h4>
+                <p>Work on product engineering and platform services.</p>
+                <h4>Requirements</h4>
+                <ul>
+                    <li>5+ years experience</li>
+                    <li>Strong JS/Cloud skills</li>
+                </ul>
+                <h4>Responsibilities</h4>
+                <ul>
+                    <li>Design systems</li>
+                    <li>Mentor team</li>
+                </ul>
+                <p><a href="#apply">Apply Now</a></p>
+            </article>
+
+            <article>
+                <h3>Cloud Solutions Architect</h3>
+                <p>Location: Big City</p>
+                <p>Type: Contract</p>
+                <h4>Description</h4>
+                <p>Lead cloud design and migration engagements.</p>
+                <h4>Requirements</h4>
+                <ul>
+                    <li>Cloud certification</li>
+                    <li>Architecture experience</li>
+                </ul>
+                <h4>Responsibilities</h4>
+                <ul>
+                    <li>Design migrations</li>
+                    <li>Client advisory</li>
+                </ul>
+                <p><a href="#apply">Apply Now</a></p>
+            </article>
+
+            <article>
+                <h3>Product Designer</h3>
+                <p>Location: Hybrid</p>
+                <p>Type: Full-time</p>
+                <h4>Description</h4>
+                <p>Design customer-facing experiences across web and mobile.</p>
+                <h4>Requirements</h4>
+                <ul>
+                    <li>Portfolio of work</li>
+                    <li>UX process knowledge</li>
+                </ul>
+                <h4>Responsibilities</h4>
+                <ul>
+                    <li>Create prototypes</li>
+                    <li>Collaborate with PMs</li>
+                </ul>
+                <p><a href="#apply">Apply Now</a></p>
+            </article>
+        </section>
+
+        <section id="apply">
+            <h2>Job Application</h2>
+            <form id="applyForm" action="#" method="post" enctype="multipart/form-data">
+                <label for="appName">Name</label>
+                <input id="appName" name="name" type="text" required>
+
+                <label for="appEmail">Email</label>
+                <input id="appEmail" name="email" type="email" required>
+
+                <label for="appPhone">Phone</label>
+                <input id="appPhone" name="phone" type="tel" required>
+
+                <label for="position">Position Applied For</label>
+                <select id="position" name="position">
+          <option>Senior Software Engineer</option>
+          <option>Cloud Solutions Architect</option>
+          <option>Product Designer</option>
+        </select>
+
+                <label for="resume">Resume (required)</label>
+                <input id="resume" name="resume" type="file" accept=".pdf,.doc,.docx" required>
+
+                <label for="cover">Cover Letter (required, min 100)</label>
+                <textarea id="cover" name="cover" required minlength="100"></textarea>
+
+                <label for="linkedin">LinkedIn</label>
+                <input id="linkedin" name="linkedin" type="url">
+
+                <label for="portfolio">Portfolio/Website</label>
+                <input id="portfolio" name="portfolio" type="url">
+
+                <label for="experience">Years of Experience</label>
+                <input id="experience" name="experience" type="number" min="0" max="50">
+
+                <label for="startDate">Available Start Date</label>
+                <input id="startDate" name="startDate" type="date">
+
+                <label for="salary">Salary Expectations</label>
+                <input id="salary" name="salary" type="number" step="0.01">
+
+                <label for="heard">How did you hear about us?</label>
+                <select id="heard" name="heard">
+          <option>LinkedIn</option>
+          <option>Company Website</option>
+          <option>Referral</option>
+          <option>Job Board</option>
+        </select>
+
+                <label for="additional">Additional Information</label>
+                <textarea id="additional" name="additional"></textarea>
+
+                <div class="form-actions">
+                    <button type="submit">Submit Application</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer><a href="privacy-policy.html">Privacy Policy</a></footer>
+</body>
+
+</html>

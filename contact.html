@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Contact — TechConsult</title>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">TechConsult</a></h1>
+        <nav><a href="index.html">Home</a> | <a href="services.html">Services</a> | <a href="quote-request.html">Quote</a></nav>
+    </header>
+
+    <main>
+        <h2>Contact Us</h2>
+        <form id="contactForm" action="#" method="post">
+            <fieldset>
+                <legend>Basic Information</legend>
+                <label for="fullName">Full Name (required)</label>
+                <input id="fullName" name="fullName" type="text" required placeholder="Jane Doe">
+
+                <label for="email">Email (required)</label>
+                <input id="email" name="email" type="email" required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" placeholder="name@example.com">
+
+                <label for="phone">Phone (required)</label>
+                <input id="phone" name="phone" type="tel" required pattern="\d{3}-\d{3}-\d{4}" placeholder="123-456-7890">
+
+                <label for="company">Company Name</label>
+                <input id="company" name="company" type="text" placeholder="Optional Company">
+
+                <label for="jobTitle">Job Title</label>
+                <input id="jobTitle" name="jobTitle" type="text" placeholder="Optional Job Title">
+            </fieldset>
+
+            <fieldset>
+                <legend>Inquiry Details</legend>
+                <p>Inquiry Type (required)</p>
+                <label><input type="radio" name="inquiryType" value="general" required> General Question</label>
+                <label><input type="radio" name="inquiryType" value="service"> Service Request</label>
+                <label><input type="radio" name="inquiryType" value="partnership"> Partnership Opportunity</label>
+                <label><input type="radio" name="inquiryType" value="career"> Career Inquiry</label>
+                <label><input type="radio" name="inquiryType" value="other"> Other</label>
+
+                <p>Service Interest (optional)</p>
+                <label><input type="checkbox" name="serviceInterest" value="web"> Web Development</label>
+                <label><input type="checkbox" name="serviceInterest" value="cloud"> Cloud Solutions</label>
+                <label><input type="checkbox" name="serviceInterest" value="digital"> Digital Transformation</label>
+                <label><input type="checkbox" name="serviceInterest" value="support"> IT Support</label>
+                <label><input type="checkbox" name="serviceInterest" value="none"> None/Other</label>
+
+                <label for="budget">Budget Range (required)</label>
+                <select id="budget" name="budget" required>
+          <option value="">Select</option>
+          <option>Under $5,000</option>
+          <option>$5,000 - $10,000</option>
+          <option>$10,000 - $25,000</option>
+          <option>$25,000 - $50,000</option>
+          <option>$50,000+</option>
+          <option>Not Sure</option>
+        </select>
+
+                <p>Project Timeline (required)</p>
+                <label><input type="radio" name="timeline" value="immediate" required> Immediate (within 1 month)</label>
+                <label><input type="radio" name="timeline" value="short"> Short-term (1-3 months)</label>
+                <label><input type="radio" name="timeline" value="medium"> Medium-term (3-6 months)</label>
+                <label><input type="radio" name="timeline" value="long"> Long-term (6+ months)</label>
+                <label><input type="radio" name="timeline" value="flexible"> Flexible</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Project Details</legend>
+                <label for="projectDesc">Project Description (required, min 50)</label>
+                <textarea id="projectDesc" name="projectDesc" required minlength="50" placeholder="Describe the project in detail..."></textarea>
+
+                <label for="specificReq">Specific Requirements</label>
+                <textarea id="specificReq" name="specificReq" placeholder="Optional details"></textarea>
+
+                <label for="attachments">File Upload (optional)</label>
+                <input id="attachments" name="attachments" type="file" accept=".pdf,.doc,.docx" multiple>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferences</legend>
+                <p>Preferred Contact Method (required)</p>
+                <label><input type="radio" name="preferredContact" value="email" required> Email</label>
+                <label><input type="radio" name="preferredContact" value="phone"> Phone</label>
+                <label><input type="radio" name="preferredContact" value="video"> Video Call</label>
+
+                <label for="bestTime">Best Time to Contact</label>
+                <input id="bestTime" name="bestTime" type="time">
+
+                <label><input id="subscribe" name="subscribe" type="checkbox"> Subscribe to Newsletter</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Agreement</legend>
+                <label><input id="agree" name="agree" type="checkbox" required> I agree to the <a href="privacy-policy.html">Privacy Policy</a></label>
+            </fieldset>
+
+            <div class="form-actions">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+
+        <section id="contact-info">
+            <h3>Contact Information</h3>
+            <p>Office: 123 Technology Way, Suite 400, Big City</p>
+            <p>Sales: (555) 123-4567 | Support: (555) 987-6543</p>
+            <p>Email: sales@techconsult.example | support@techconsult.example</p>
+            <p>Office hours: Mon-Fri 9:00 — 17:00</p>
+            <h4>Map</h4>
+            <iframe width="600" height="300" src="https://www.google.com/maps/embed?pb=!1m18!" title="Location map placeholder"></iframe>
+        </section>
+    </main>
+
+    <footer>
+        <a href="privacy-policy.html">Privacy Policy</a>
+    </footer>
+
+</body>
+
+</html>

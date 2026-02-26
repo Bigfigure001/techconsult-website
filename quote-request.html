@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Quote Request — TechConsult</title>
+    <script>
+        function setDateMinimums() {
+            const today = new Date().toISOString().split('T')[0];
+            const start = document.getElementById('startDate');
+            const end = document.getElementById('endDate');
+            if (start) start.min = today;
+            if (end) end.min = today;
+        }
+
+        function init() {
+            setDateMinimums();
+            const form = document.getElementById('quoteForm');
+            const start = document.getElementById('startDate');
+            const end = document.getElementById('endDate');
+            const budget = document.getElementById('budgetRange');
+            const budgetVal = document.getElementById('budgetValue');
+
+            if (budget && budgetVal) {
+                budget.addEventListener('input', function() {
+                    budgetVal.textContent = '$' + budget.value;
+                });
+            }
+
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    if (!form.checkValidity()) {
+                        form.reportValidity();
+                        return;
+                    }
+                    if (start && end && start.value && end.value && end.value <= start.value) {
+                        end.setCustomValidity('Completion date must be after start date');
+                        end.reportValidity();
+                        return;
+                    } else if (end) {
+                        end.setCustomValidity('');
+                    }
+                    alert('Quote request submitted (demo)');
+                });
+            }
+        }
+        window.addEventListener('DOMContentLoaded', init);
+    </script>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">TechConsult</a></h1>
+    </header>
+
+    <main>
+        <h2>Quote Request</h2>
+        <form id="quoteForm" action="#" method="post" novalidate>
+            <fieldset>
+                <legend>Client Information</legend>
+                <label for="qFullName">Full Name</label>
+                <input id="qFullName" name="fullName" type="text" required placeholder="Jane Doe">
+
+                <label for="qEmail">Email</label>
+                <input id="qEmail" name="email" type="email" required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" placeholder="name@example.com">
+
+                <label for="qPhone">Phone</label>
+                <input id="qPhone" name="phone" type="tel" required pattern="\d{3}-\d{3}-\d{4}" placeholder="123-456-7890">
+
+                <label for="qCompany">Company</label>
+                <input id="qCompany" name="company" type="text" placeholder="Company">
+
+                <label for="website">Company Website</label>
+                <input id="website" name="website" type="url" placeholder="https://example.com">
+
+                <label for="industry">Industry</label>
+                <input list="industries" id="industry" name="industry" placeholder="Select or type">
+                <datalist id="industries">
+          <option>Technology</option>
+          <option>Healthcare</option>
+          <option>Finance</option>
+          <option>Retail</option>
+          <option>Manufacturing</option>
+          <option>Education</option>
+          <option>Government</option>
+          <option>Transportation</option>
+          <option>Energy</option>
+          <option>Hospitality</option>
+        </datalist>
+            </fieldset>
+
+            <fieldset>
+                <legend>Project Scope</legend>
+                <label for="projectType">Project Type (required)</label>
+                <select id="projectType" name="projectType" required>
+          <option value="">Select</option>
+          <optgroup label="Web Development">
+            <option>New Website</option>
+            <option>Website Redesign</option>
+            <option>E-commerce Site</option>
+          </optgroup>
+          <optgroup label="Cloud Solutions">
+            <option>Migration</option>
+            <option>Infrastructure Setup</option>
+          </optgroup>
+          <optgroup label="Digital Transformation">
+            <option>Process Automation</option>
+            <option>System Integration</option>
+          </optgroup>
+        </select>
+
+                <label for="numPages">Number of Pages/Modules</label>
+                <input id="numPages" name="numPages" type="number" min="1" max="100" required value="1">
+
+                <fieldset>
+                    <legend>Required Features (select all that apply)</legend>
+                    <label><input type="checkbox" name="features" value="auth"> Authentication</label>
+                    <label><input type="checkbox" name="features" value="payments"> Payments</label>
+                    <label><input type="checkbox" name="features" value="reports"> Reporting</label>
+                    <label><input type="checkbox" name="features" value="api"> Public API</label>
+                    <label><input type="checkbox" name="features" value="admin"> Admin Panel</label>
+                    <label><input type="checkbox" name="features" value="analytics"> Analytics</label>
+                    <label><input type="checkbox" name="features" value="search"> Search</label>
+                    <label><input type="checkbox" name="features" value="multilang"> Multilanguage</label>
+                    <label><input type="checkbox" name="features" value="ecom"> E-commerce</label>
+                    <label><input type="checkbox" name="features" value="mobile"> Mobile App Integration</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Integration Needs</legend>
+                    <label><input type="checkbox" name="integrations" value="crm"> CRM</label>
+                    <label><input type="checkbox" name="integrations" value="erp"> ERP</label>
+                    <label><input type="checkbox" name="integrations" value="payroll"> Payroll</label>
+                </fieldset>
+
+                <label for="customReq">Custom Requirements</label>
+                <textarea id="customReq" name="customReq" placeholder="Any custom needs..."></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Timeline & Budget</legend>
+                <label for="startDate">Desired Start Date</label>
+                <input id="startDate" name="startDate" type="date" required>
+
+                <label for="endDate">Desired Completion Date</label>
+                <input id="endDate" name="endDate" type="date" required>
+
+                <label for="budgetRange">Estimated Budget</label>
+                <input id="budgetRange" name="budgetRange" type="range" min="1000" max="200000" value="50000">
+                <span id="budgetValue">$50000</span>
+
+                <label for="paymentPref">Payment Preference</label>
+                <select id="paymentPref" name="paymentPref">
+          <option>Milestone-based</option>
+          <option>Net 30</option>
+          <option>Retainer</option>
+        </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Additional Details</legend>
+                <label for="currentTech">Current Systems/Technologies</label>
+                <textarea id="currentTech" name="currentTech"></textarea>
+
+                <label for="inspiration">Competitors / Inspiration (URLs)</label>
+                <input id="inspiration" name="inspiration" type="text" placeholder="https://example.com, https://another.com">
+
+                <label for="specialReq">Special Requests</label>
+                <textarea id="specialReq" name="specialReq"></textarea>
+            </fieldset>
+
+            <div class="form-actions">
+                <button type="submit">Submit Request</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+    </main>
+
+    <footer><a href="privacy-policy.html">Privacy Policy</a></footer>
+</body>
+
+</html>
