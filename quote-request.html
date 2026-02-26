@@ -55,9 +55,9 @@
         <h1><a href="index.html">TechConsult</a></h1>
     </header>
 
-    <main>
-        <h2>Quote Request</h2>
-        <form id="quoteForm" action="#" method="post" novalidate>
+    <main id="main" role="main">
+        <h2 id="quote-heading">Quote Request</h2>
+        <form id="quoteForm" action="#" method="post" novalidate aria-labelledby="quote-heading">
             <fieldset>
                 <legend>Client Information</legend>
                 <label for="qFullName">Full Name</label>
@@ -176,6 +176,7 @@
                 <button type="reset">Reset</button>
             </div>
         </form>
+        <script src="assets/js/quote.js"></script>
     </main>
 
     <footer><a href="privacy-policy.html">Privacy Policy</a></footer>
