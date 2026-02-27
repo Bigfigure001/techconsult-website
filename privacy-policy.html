@@ -11,9 +11,8 @@
     <header>
         <h1>Privacy Policy</h1>
     </header>
-    <main>
-        <p>Last updated: February 26, 2026</p>
-        <nav>
+    <main id="main" role="main">
+        <nav aria-label="Privacy sections">
             <ul>
                 <li><a href="#info">Information We Collect</a></li>
                 <li><a href="#use">How We Use Your Information</a></li>
@@ -24,40 +23,46 @@
                 <li><a href="#contact">Contact Information</a></li>
             </ul>
         </nav>
-
-        <section id="info">
-            <h2>Information We Collect</h2>
-            <p>We collect personal and non-personal information necessary to provide services.</p>
+        <section id="info" aria-labelledby="info-heading">
+            <h2 id="info-heading">Information We Collect</h2>
+            <p>We collect personal information you provide directly (for example, when you submit a contact or quote request), usage data collected automatically (such as IP address and browser type), and any other information you choose to share.</p>
+            <ul>
+                <li>Contact details: name, email, phone, company</li>
+                <li>Project information: descriptions, budgets, timelines</li>
+                <li>Technical data: IP address, cookies, device identifiers</li>
+            </ul>
         </section>
 
-        <section id="use">
-            <h2>How We Use Your Information</h2>
-            <p>To provide services, communicate, and improve our offerings.</p>
+        <section id="use" aria-labelledby="use-heading">
+            <h2 id="use-heading">How We Use Your Information</h2>
+            <p>We use personal data to provide our services, respond to requests, process quotes and applications, improve our website and offerings, and comply with legal obligations.</p>
+            <p>We do not sell personal data. Where required by law, we will obtain consent or provide opt-outs for marketing communications.</p>
         </section>
 
-        <section id="security">
-            <h2>Data Security</h2>
-            <p>We implement reasonable safeguards to protect data.</p>
+        <section id="security" aria-labelledby="security-heading">
+            <h2 id="security-heading">Data Security</h2>
+            <p>We maintain administrative, technical, and physical safeguards designed to protect your personal information. Access to data is limited to authorized personnel and vendors on a need-to-know basis.</p>
+            <p>While we strive to protect data, no method of transmission or storage is completely secure — please contact us if you suspect a data breach.</p>
         </section>
 
-        <section id="cookies">
-            <h2>Cookies Policy</h2>
-            <p>We use cookies to improve site experience. You can manage settings in your browser.</p>
+        <section id="cookies" aria-labelledby="cookies-heading">
+            <h2 id="cookies-heading">Cookies & Tracking</h2>
+            <p>We use cookies and similar technologies for site functionality, analytics, and to improve user experience. You can control cookies through your browser settings.</p>
         </section>
 
-        <section id="third">
-            <h2>Third-Party Services</h2>
-            <p>We may share data with trusted third-party providers under contracts.</p>
+        <section id="third" aria-labelledby="third-heading">
+            <h2 id="third-heading">Third-Party Services</h2>
+            <p>We may share information with service providers who perform services on our behalf (hosting, analytics, email delivery). We require vendors to protect personal data in accordance with applicable laws.</p>
         </section>
 
-        <section id="rights">
-            <h2>Your Rights</h2>
-            <p>You can request access, correction, or deletion of personal data.</p>
+        <section id="rights" aria-labelledby="rights-heading">
+            <h2 id="rights-heading">Your Rights</h2>
+            <p>You have the right to access, correct, or delete your personal data, and to object to or restrict certain processing. To exercise these rights, contact us using the details below.</p>
         </section>
 
-        <section id="contact">
-            <h2>Contact Information</h2>
-            <p>For privacy inquiries: privacy@techconsult.example</p>
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact Information</h2>
+            <p>For privacy inquiries or to exercise your rights, email: privacy@techconsult.example</p>
         </section>
     </main>
 </body>
