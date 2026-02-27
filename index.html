@@ -9,9 +9,10 @@
 </head>
 
 <body>
-    <header>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header role="banner">
         <div class="brand"><a href="index.html">TechConsult</a></div>
-        <nav>
+        <nav role="navigation" aria-label="Main navigation">
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
@@ -24,14 +25,28 @@
         <div class="cta"><a href="quote-request.html">Get a Quote</a></div>
     </header>
 
-    <main>
+    <main id="main">
         <section id="hero">
             <h1>Partner with TechConsult to accelerate your digital transformation</h1>
             <p>We design, build, and operate cloud-native solutions that scale with your business.</p>
             <p>
-                <a href="quote-request.html">Get Started</a>
-                <a href="#services-overview">Learn More</a>
+                <a class="btn primary" href="quote-request.html">Get Started</a>
+                <a class="btn secondary" href="#services-overview">Learn More</a>
             </p>
+            <ul class="hero-features">
+                <li>Fast cloud migrations</li>
+                <li>Scalable architectures</li>
+                <li>Managed 24/7 support</li>
+            </ul>
+        </section>
+
+        <section id="case-study">
+            <h2>Featured Case Study</h2>
+            <article>
+                <h3>Modernizing FinCo's Platform</h3>
+                <p>We migrated FinCo's legacy platform to a cloud-native architecture, improving uptime and increasing conversions by 40%.</p>
+                <p><a href="services.html#case-studies">Read the full case study</a></p>
+            </article>
         </section>
 
         <section id="services-overview">
