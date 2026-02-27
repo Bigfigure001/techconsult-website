@@ -8,18 +8,18 @@
 </head>
 
 <body>
-    <header>
+    <header role="banner">
         <h1><a href="index.html">TechConsult</a></h1>
     </header>
 
-    <main>
-        <section id="why-work">
-            <h2>Why Work With Us</h2>
-            <p>We offer impactful projects, career growth, and a collaborative culture.</p>
+    <main id="main" role="main">
+        <section id="why-work" aria-labelledby="why-work-heading">
+            <h2 id="why-work-heading">Why Work With Us</h2>
+            <p class="lead">We offer impactful projects, career growth, and a collaborative culture focused on outcomes.</p>
         </section>
 
-        <section id="open-positions">
-            <h2>Open Positions</h2>
+        <section id="open-positions" aria-labelledby="open-positions-heading">
+            <h2 id="open-positions-heading">Open Positions</h2>
             <article>
                 <h3>Senior Software Engineer</h3>
                 <p>Location: Remote / Big City</p>
@@ -76,6 +76,16 @@
                 </ul>
                 <p><a href="#apply">Apply Now</a></p>
             </article>
+
+            <aside aria-labelledby="benefits-heading" class="benefits">
+                <h3 id="benefits-heading">Benefits</h3>
+                <ul>
+                    <li>Competitive compensation</li>
+                    <li>Flexible working</li>
+                    <li>Health & wellness programs</li>
+                    <li>Training & certification support</li>
+                </ul>
+            </aside>
         </section>
 
         <section id="apply">
