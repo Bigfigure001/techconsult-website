@@ -13,10 +13,11 @@
         <nav><a href="index.html">Home</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a></nav>
     </header>
 
-    <main>
-        <section>
-            <h2>Services Overview</h2>
+    <main id="main" role="main">
+        <section aria-labelledby="services-overview-heading">
+            <h2 id="services-overview-heading">Services Overview</h2>
             <p>We deliver a range of services tailored to enterprise needs.</p>
+            <p class="lead">From strategy and architecture to delivery and managed operations—we help you move faster with less risk.</p>
         </section>
 
         <section id="detailed-services">
@@ -44,7 +45,7 @@
 
             <article id="cloud-solutions">
                 <h3>Cloud Solutions</h3>
-                <p>Cloud architecture, migrations, and managed cloud services.</p>
+                <p>Cloud architecture, migrations, and managed cloud services, including cost optimization and secure, compliant deployments.</p>
                 <h4>Key Benefits</h4>
                 <ul>
                     <li>Reduced costs</li>
@@ -53,6 +54,7 @@
                 <h4>Technologies</h4>
                 <ul>
                     <li>AWS, Azure, GCP</li>
+                    <li>Terraform, Kubernetes</li>
                 </ul>
                 <h4>Deliverables</h4>
                 <ul>
@@ -99,6 +101,11 @@
                 </ul>
                 <p>Pricing: Basic</p>
             </article>
+        </section>
+        <section id="contact-cta">
+            <h2>Discuss your project</h2>
+            <p>Want to explore a migration or new product build? Our team will scope options and provide a phased plan.</p>
+            <p><a class="btn primary" href="contact.html">Contact Us</a> <a class="btn" href="quote-request.html">Request a Quote</a></p>
         </section>
 
         <section id="comparison">
