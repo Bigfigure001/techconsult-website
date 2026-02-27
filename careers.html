@@ -88,9 +88,9 @@
             </aside>
         </section>
 
-        <section id="apply">
-            <h2>Job Application</h2>
-            <form id="applyForm" action="#" method="post" enctype="multipart/form-data">
+        <section id="apply" aria-labelledby="apply-heading">
+            <h2 id="apply-heading">Job Application</h2>
+            <form id="applyForm" action="#" method="post" enctype="multipart/form-data" aria-labelledby="apply-heading">
                 <label for="appName">Name</label>
                 <input id="appName" name="name" type="text" required>
 
@@ -143,6 +143,7 @@
                     <button type="submit">Submit Application</button>
                 </div>
             </form>
+                <script src="assets/js/careers.js"></script>
         </section>
     </main>
 
